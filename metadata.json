@@ -1,0 +1,7 @@
+{
+  "name": "BlueSync Audio Hub",
+  "description": "Broadcast synchronized audio to multiple Bluetooth devices and speakers simultaneously using Web Audio sink routing.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
